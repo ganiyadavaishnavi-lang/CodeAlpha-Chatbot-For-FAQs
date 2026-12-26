@@ -1,0 +1,290 @@
+[
+  {
+    "id": "faq-001",
+    "category": "Admissions",
+    "question": "How do I apply for college admission?",
+    "answer": "To apply for admission, visit the official online admissions portal, create a student account, fill out the application form with your academic details, upload scanned copies of your transcripts and ID proof, pay the application fee online, and submit the form before the announced deadline. You can track your application status directly from your applicant dashboard.",
+    "keywords": ["apply", "admission", "application", "enroll", "registration", "process", "join"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-002",
+    "category": "Admissions",
+    "question": "What documents are required during admission?",
+    "answer": "Applicants must submit: (1) 10th and 12th grade mark sheets and passing certificates, (2) Transfer Certificate (TC) and Migration Certificate, (3) Government-issued photo ID (Passport, National ID, or Driver's License), (4) Entrance exam scorecard (if applicable), (5) Passport-size photographs, and (6) Category or income certificate for scholarship or reservation claims.",
+    "keywords": ["documents", "certificates", "mark sheet", "transcript", "id proof", "required", "admission"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-003",
+    "category": "Admissions",
+    "question": "What is the eligibility criteria for undergraduate programs?",
+    "answer": "Candidates seeking undergraduate admission must have completed higher secondary education (10+2 or equivalent) from a recognized board with a minimum aggregate of 50% (45% for reserved categories). Engineering and science programs require Physics, Chemistry, and Mathematics, while Commerce and Arts programs accept qualifying streams as listed in the prospectus.",
+    "keywords": ["eligibility", "criteria", "undergraduate", "ug", "percentage", "qualification", "cutoff"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-004",
+    "category": "Courses & Departments",
+    "question": "What courses and departments are offered at the college?",
+    "answer": "The college offers undergraduate and postgraduate programs across six core departments: Computer Science & Engineering, Electronics & Communication, Mechanical Engineering, Business Administration (BBA/MBA), Commerce & Finance (B.Com/M.Com), and Applied Sciences & Humanities (B.Sc/M.Sc).",
+    "keywords": ["courses", "departments", "programs", "degrees", "branches", "majors", "streams", "offer"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-005",
+    "category": "Courses & Departments",
+    "question": "How can I change my elective course or department?",
+    "answer": "Elective changes are permitted during the first two weeks of each semester through the Student Portal under Course Registration. Department transfers are considered only at the end of the first year based on academic standing (minimum 8.0 CGPA), seat availability, and approval from both Heads of Department.",
+    "keywords": ["change", "elective", "department", "transfer", "branch", "switch", "subject"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-006",
+    "category": "Courses & Departments",
+    "question": "What is the duration of undergraduate and postgraduate degrees?",
+    "answer": "Engineering programs (B.Tech/B.E.) last 4 years (8 semesters). Undergraduate programs in Science, Commerce, and Business (B.Sc, B.Com, BBA) last 3 years (6 semesters). All postgraduate programs (M.Tech, MBA, M.Sc, M.Com) are 2 years (4 semesters).",
+    "keywords": ["duration", "years", "semesters", "btech", "mba", "msc", "undergraduate", "postgraduate"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-007",
+    "category": "Fee Structure",
+    "question": "What is the annual tuition fee structure?",
+    "answer": "Annual tuition fees depend on the selected program: Engineering programs are $4,800 per year, Business Administration (BBA/MBA) is $4,200 per year, Science and Computer Applications are $3,400 per year, and Commerce programs are $2,900 per year. Lab, library, and examination fees are billed per semester. Refer to the Finance Office circular for the exact itemized schedule.",
+    "keywords": ["fee", "fees", "tuition", "cost", "structure", "annual", "price", "semester fee"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-008",
+    "category": "Fee Structure",
+    "question": "How can I pay my college fees online?",
+    "answer": "Log in to the Student Management Portal, open the Finance & Billing tab, select the pending semester invoice, and pay securely using credit/debit card, net banking, or approved digital wallet. An official PDF receipt is generated immediately after successful confirmation.",
+    "keywords": ["pay", "online", "payment", "receipt", "portal", "card", "banking", "billing"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-009",
+    "category": "Fee Structure",
+    "question": "Is there a fee installment plan or refund policy?",
+    "answer": "Yes. Students can split semester tuition into two equal installments by applying through the Finance Office at least 10 days before the due date. For withdrawals, 100% of tuition (minus a small processing fee) is refunded before classes begin, and 50% is refunded within the first 15 days of the semester.",
+    "keywords": ["installment", "refund", "late fee", "withdrawal", "split", "due date", "policy"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-010",
+    "category": "Examinations",
+    "question": "When are mid-semester and final examinations conducted?",
+    "answer": "Mid-semester exams are conducted in Week 8 of each 16-week semester. Final end-semester examinations begin in Week 16. The detailed subject-wise timetable is published by the Controller of Examinations at least 3 weeks prior to each exam cycle.",
+    "keywords": ["exam", "exams", "examination", "schedule", "timetable", "midterm", "final", "when"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-011",
+    "category": "Examinations",
+    "question": "How do I download my exam admit card or hall ticket?",
+    "answer": "Admit cards are released on the Student Portal 7 days before examinations start. Navigate to Examinations > Admit Card and click Download PDF. Ensure all tuition dues are cleared and attendance criteria are satisfied to unlock the hall ticket.",
+    "keywords": ["admit card", "hall ticket", "download", "exam", "pdf", "entry pass"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-012",
+    "category": "Examinations",
+    "question": "How can I apply for exam revaluation or check my results?",
+    "answer": "Semester results are published under Student Portal > Academic Records within 30 days after the final exam. If you wish to request revaluation or a photocopy of your answer script, submit the online revaluation request within 10 days of result declaration along with the prescribed per-subject fee.",
+    "keywords": ["results", "grades", "revaluation", "recheck", "marks", "cgpa", "transcript", "score"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-013",
+    "category": "Academic Calendar",
+    "question": "When does the new academic semester start?",
+    "answer": "The Fall semester begins in the first week of August and concludes in early December. The Spring semester starts in mid-January and finishes in mid-May. Orientation week for newly admitted students is held one week before Fall classes begin.",
+    "keywords": ["semester", "start", "academic calendar", "opening", "fall", "spring", "orientation", "dates"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-014",
+    "category": "Academic Calendar",
+    "question": "Where can I view college holidays and term breaks?",
+    "answer": "The complete Academic Calendar—including national holidays, mid-semester breaks, winter/summer vacations, exam weeks, and cultural fest dates—is available in the Downloads section of the college website and inside the Student Portal dashboard.",
+    "keywords": ["holiday", "holidays", "vacation", "break", "calendar", "schedule", "festival", "term"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-015",
+    "category": "Academic Calendar",
+    "question": "What are the deadlines for course add and drop?",
+    "answer": "Students may add or drop elective courses without penalty during the first 14 calendar days of the semester. Dropping a course after Week 2 and before Week 6 is recorded as a 'W' (Withdrawal) on the transcript with no GPA impact.",
+    "keywords": ["add", "drop", "deadline", "course registration", "withdrawal", "calendar"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-016",
+    "category": "Attendance",
+    "question": "What is the minimum attendance requirement for exams?",
+    "answer": "Students must maintain a minimum of 75% attendance in each theory and laboratory course to be eligible to appear for end-semester examinations. Attendance between 65% and 74% may be condoned only with valid medical documentation approved by the Dean of Academics.",
+    "keywords": ["attendance", "minimum", "percentage", "75", "requirement", "shortage", "exam eligibility"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-017",
+    "category": "Attendance",
+    "question": "How do I check my daily attendance percentage?",
+    "answer": "Attendance is updated daily by faculty members and can be tracked live under Student Portal > Attendance Overview. The dashboard displays subject-wise percentages, total classes attended, and automated alerts if a subject falls below 80%.",
+    "keywords": ["check", "attendance", "track", "daily", "portal", "percentage", "report"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-018",
+    "category": "Attendance",
+    "question": "How do I apply for medical leave or duty leave?",
+    "answer": "For medical leave, upload a doctor's certificate and leave request form via the Student Portal within 3 working days of returning to campus. For college events, sports, or academic conferences, submit a Duty Leave form endorsed by your faculty coordinator before the event date.",
+    "keywords": ["medical", "leave", "duty leave", "absent", "sick", "certificate", "condonation"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-019",
+    "category": "Hostel Facilities",
+    "question": "Are hostel facilities available on campus?",
+    "answer": "Yes. The college provides separate, secure residential hostels for men and women on campus with single, double, and triple occupancy rooms. Facilities include high-speed Wi-Fi, 24/7 power backup, laundry rooms, study halls, filtered drinking water, round-the-clock security, and a dining mess serving nutritious meals.",
+    "keywords": ["hostel", "dorm", "accommodation", "room", "stay", "facilities", "mess", "wifi"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-020",
+    "category": "Hostel Facilities",
+    "question": "How do I apply for hostel accommodation and what are the fees?",
+    "answer": "Hostel applications open immediately after admission confirmation through the Student Portal under Residential Services. Rooms are allocated on a first-come, first-served basis with preference for outstation students. Annual hostel fees including mess charges range from $1,800 (triple) to $2,800 (single).",
+    "keywords": ["hostel", "apply", "allocation", "fee", "cost", "room", "charges", "mess"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-021",
+    "category": "Hostel Facilities",
+    "question": "What are the hostel curfew timings and visitor rules?",
+    "answer": "Residents must return to their hostel blocks by 9:30 PM on weekdays and 10:30 PM on weekends unless prior late-entry permission is approved by the warden. Visitors are permitted only in the designated common lounge between 4:00 PM and 7:30 PM with valid sign-in registration.",
+    "keywords": ["curfew", "timings", "hostel", "rules", "visitors", "late entry", "warden"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-022",
+    "category": "Library",
+    "question": "What are the central library opening hours?",
+    "answer": "The Central Library is open Monday through Friday from 8:00 AM to 9:00 PM, and on Saturdays from 9:00 AM to 5:00 PM. During final examination weeks, the reading hall remains open until 11:30 PM. It is closed on Sundays and official national holidays.",
+    "keywords": ["library", "hours", "timings", "open", "close", "reading room", "weekend"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-023",
+    "category": "Library",
+    "question": "How many books can a student borrow and for how long?",
+    "answer": "Undergraduate students can borrow up to 4 books at a time for 14 days, while postgraduate and research students can borrow up to 6 books for 21 days. Books can be renewed once online if no other student has reserved them. Late returns incur a fine of $0.50 per day per book.",
+    "keywords": ["borrow", "books", "limit", "library", "return", "fine", "renew", "duration"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-024",
+    "category": "Library",
+    "question": "Does the library provide e-books and digital journal access?",
+    "answer": "Yes. Registered students receive free 24/7 access to the Digital Library portal featuring over 40,000 e-books, IEEE/Springer/ACM research journals, past examination papers, and study repositories using their college email credentials.",
+    "keywords": ["digital library", "ebooks", "journals", "online", "ieee", "papers", "access"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-025",
+    "category": "Transportation",
+    "question": "Does the college provide bus or shuttle transportation?",
+    "answer": "Yes. The college operates a fleet of GPS-enabled buses covering 18 major city routes, railway stations, and suburban stops. Buses run in the morning before 8:30 AM classes and return after 4:30 PM and 6:00 PM slots.",
+    "keywords": ["bus", "transport", "transportation", "shuttle", "route", "commute", "pickup"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-026",
+    "category": "Transportation",
+    "question": "How do I apply for a college bus pass?",
+    "answer": "Submit a Transport Pass request through the Student Portal under Campus Services by selecting your nearest boarding point. Once approved, pay the semester transport fee ($180–$320 depending on distance) and collect your smart transit ID card from the Transport Office.",
+    "keywords": ["bus pass", "apply", "transport fee", "card", "pass", "boarding", "route"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-027",
+    "category": "Transportation",
+    "question": "Is student parking available on campus?",
+    "answer": "Dedicated parking zones for bicycles, two-wheelers, and cars are available near Gate 2 and Gate 3. Students must register their vehicle number and valid license at the Security Office to receive a free annual campus parking decal.",
+    "keywords": ["parking", "vehicle", "car", "bike", "bicycle", "sticker", "decal", "campus"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-028",
+    "category": "Scholarships",
+    "question": "What scholarships and financial aid are available?",
+    "answer": "The college offers Merit Scholarships (25% to 100% tuition waiver for top entrance/semester performers), Need-Based Financial Aid, Sports & Cultural Excellence Grants, and Alumni Endowment Scholarships. Eligible students may also apply for government-sponsored scholarship schemes through the Financial Aid Office.",
+    "keywords": ["scholarship", "scholarships", "financial aid", "waiver", "merit", "grant", "funding"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-029",
+    "category": "Scholarships",
+    "question": "How do I apply for a merit or need-based scholarship?",
+    "answer": "Scholarship applications open at the start of every academic year via Student Portal > Financial Aid. Upload academic transcripts, recommendation notes (if required), and family income documentation for need-based aid. The Scholarship Committee publishes awards within 4 weeks of the application deadline.",
+    "keywords": ["apply", "scholarship", "merit", "need based", "income", "deadline", "form"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-030",
+    "category": "Scholarships",
+    "question": "How do I renew my scholarship for the next year?",
+    "answer": "To renew an active scholarship, students must maintain a minimum CGPA of 8.0 (or 7.0 for need-based aid), achieve at least 75% attendance, and have no pending disciplinary actions. Renewal is verified automatically after Spring semester results are published.",
+    "keywords": ["renew", "scholarship", "cgpa", "eligibility", "continuation", "keep"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-031",
+    "category": "Placements",
+    "question": "What placement opportunities and companies visit the campus?",
+    "answer": "The Training & Placement Cell hosts over 90 national and multinational recruiters annually across software engineering, consulting, analytics, core engineering, and finance. Recent recruiting drives include full-time roles and summer internships with an overall placement rate above 88% for eligible graduating students.",
+    "keywords": ["placement", "placements", "jobs", "recruiters", "companies", "internships", "career", "hiring"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-032",
+    "category": "Placements",
+    "question": "How does the placement cell help students prepare for interviews?",
+    "answer": "The Placement Cell runs structured readiness programs starting in the third year, including resume-building workshops, aptitude and coding bootcamps, group discussion clinics, one-on-one mock technical and HR interviews, and industry mentor sessions.",
+    "keywords": ["prepare", "interview", "training", "resume", "mock", "bootcamp", "placement cell"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-033",
+    "category": "Placements",
+    "question": "What is the eligibility criteria to sit for campus placements?",
+    "answer": "Final-year students must hold a minimum 6.5 CGPA with no active backlogs (individual companies may specify higher thresholds), maintain 75% attendance in placement training sessions, and register on the Placement Portal before the placement season begins.",
+    "keywords": ["placement", "eligibility", "backlog", "cgpa", "criteria", "register", "campus drive"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-034",
+    "category": "Contact Information",
+    "question": "How can I contact the college administration office?",
+    "answer": "You can reach the Main Administration Office Monday to Friday, 9:00 AM to 5:00 PM at +1 (555) 234-8900 or email info@westridgecollege.edu. For admissions inquiries email admissions@westridgecollege.edu; for fee and billing questions email finance@westridgecollege.edu.",
+    "keywords": ["contact", "phone", "email", "address", "office", "administration", "support", "helpdesk"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-035",
+    "category": "Contact Information",
+    "question": "Where is the college campus located?",
+    "answer": "The main campus is located at 420 University Avenue, Academic District, Westridge, CA 94025. The campus is 15 minutes from the Central Railway Station and easily accessible via city bus routes 12, 18, and 24.",
+    "keywords": ["location", "address", "directions", "map", "where", "campus", "reach"],
+    "updatedAt": "2026-08-01"
+  },
+  {
+    "id": "faq-036",
+    "category": "Contact Information",
+    "question": "Who should I contact for IT helpdesk or student portal login issues?",
+    "answer": "If you are locked out of your Student Portal, campus Wi-Fi, or college email, submit a ticket at helpdesk@westridgecollege.edu or visit the IT Support Desk in Block B, Room 104 between 8:30 AM and 6:00 PM on working days. Include your Student ID number for faster resolution.",
+    "keywords": ["it", "helpdesk", "password", "login", "portal", "wifi", "technical support", "email"],
+    "updatedAt": "2026-08-01"
+  }
+]

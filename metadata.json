@@ -1,0 +1,6 @@
+{
+  "name": "FAQ Genius – Smart FAQ Chatbot",
+  "description": "Intelligent college FAQ chatbot powered by NLP preprocessing, TF-IDF vectorization, cosine similarity matching, optional Gemini fallback, voice input, text-to-speech, and an admin knowledge base manager.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
